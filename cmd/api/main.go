@@ -910,7 +910,7 @@ func osctrlAPIService() {
 	if tlsTermination {
 		srv.TLSConfig = &tls.Config{
 			MinVersion:       tls.VersionTLS12,
-			CurvePreferences: []tls.CurveID{tls.CurveP521, tls.CurveP384, tls.CurveP256},
+			CurvePreferences: []tls.CurveID{tls.SecP256r1MLKEM768, tls.CurveP521, tls.CurveP384, tls.CurveP256},
 			CipherSuites: []uint16{
 				tls.TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,
 				tls.TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA,
